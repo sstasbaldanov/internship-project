@@ -1,0 +1,125 @@
+/* Сброс отступов и шрифты */
+• {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Шапка сайта */
+.site-header {
+    background-color: #004080;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.site-header h1 {
+    margin-bottom: 10px;
+}
+
+.site-header nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.site-header nav a:hover {
+    color: #ffcc00;
+}
+
+/* Основной контент */
+.site-main h2 {
+    margin-bottom: 20px;
+    color: #004080;
+}
+
+.images-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0 30px;
+    gap: 15px;
+}
+
+.images-row img {
+    width: 32%;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    object-fit: cover;
+    height: 200px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.contact-form button {
+    background-color: #004080;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #003060;
+}
+
+/* Сообщения об ошибках и успехе */
+.message {
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.message.error {
+    background-color: #ffe0e0;
+    border: 1px solid #d9534f;
+    color: #a94442;
+}
+
+.message.success {
+    background-color: #e0ffe0;
+    border: 1px solid #5cb85c;
+    color: #3c763d;
+}
+
+/* Подвал сайта */
+.site-footer {
+    background-color: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
